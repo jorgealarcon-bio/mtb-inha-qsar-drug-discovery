@@ -1,0 +1,23 @@
+task,split,model,r2,rmse,mae,spearman_rho,roc_auc,pr_auc,f1,balanced_acc,ef_10pct
+Regression,Random 5-Fold CV,Ridge (ECFP4+Desc),0.567,0.7777,0.541,0.718,,,,,
+Regression,Scaffold 5-Fold CV,Ridge (ECFP4+Desc),0.4328,0.8901,0.6769,0.5626,,,,,
+Regression,Random 5-Fold CV,RF (PhysChem Only),0.5704,0.7746,0.5791,0.6916,,,,,
+Regression,Scaffold 5-Fold CV,RF (PhysChem Only),0.4402,0.8842,0.6946,0.626,,,,,
+Regression,Random 5-Fold CV,RF (ECFP4+Desc),0.7056,0.6412,0.482,0.7845,,,,,
+Regression,Scaffold 5-Fold CV,RF (ECFP4+Desc),0.6099,0.7382,0.5642,0.7372,,,,,
+Regression,Random 5-Fold CV,ExtraTrees (ECFP4+Desc),0.7217,0.6234,0.4579,0.7981,,,,,
+Regression,Scaffold 5-Fold CV,ExtraTrees (ECFP4+Desc),0.6091,0.7389,0.5489,0.7162,,,,,
+Regression,Random 5-Fold CV,SVR-RBF (ECFP4+Desc),0.6861,0.6621,0.4954,0.7978,,,,,
+Regression,Scaffold 5-Fold CV,SVR-RBF (ECFP4+Desc),0.4877,0.8459,0.6793,0.6053,,,,,
+Classification,Random 5-Fold CV,LogReg (ECFP4+Desc),,,,,0.8825,0.8253,0.7538,0.7968,2.36
+Classification,Scaffold 5-Fold CV,LogReg (ECFP4+Desc),,,,,0.8552,0.8116,0.7336,0.7808,2.36
+Classification,Random 5-Fold CV,RF (PhysChem Only),,,,,0.9011,0.8733,0.7698,0.8092,2.44
+Classification,Scaffold 5-Fold CV,RF (PhysChem Only),,,,,0.8501,0.7998,0.7176,0.7673,2.36
+Classification,Random 5-Fold CV,RF (ECFP4+Desc),,,,,0.9207,0.8949,0.8165,0.8473,2.51
+Classification,Scaffold 5-Fold CV,RF (ECFP4+Desc),,,,,0.9027,0.88,0.7893,0.8251,2.51
+Classification,Random 5-Fold CV,ExtraTrees (ECFP4+Desc),,,,,0.9215,0.8888,0.7984,0.8325,2.44
+Classification,Scaffold 5-Fold CV,ExtraTrees (ECFP4+Desc),,,,,0.8889,0.8705,0.7601,0.8006,2.51
+Classification,Random 5-Fold CV,SVC-RBF (ECFP4+Desc),,,,,0.8933,0.829,0.7829,0.8202,2.22
+Classification,Scaffold 5-Fold CV,SVC-RBF (ECFP4+Desc),,,,,0.8177,0.7768,0.7082,0.7611,2.22
+Regression,Y-Randomization (5x),RF (Shuffled Y),-0.054,,,,,,,,
+Classification,Y-Randomization (5x),RF (Shuffled Y),,,,,0.504,,,,

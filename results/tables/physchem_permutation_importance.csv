@@ -1,0 +1,12 @@
+descriptor,mean_scaffold_perm_importance_r2
+RotBonds,0.1692
+TPSA,0.0996
+LogP,0.0602
+NumHeteroatoms,0.0523
+FractionCSP3,0.0418
+MolWt,0.0256
+HBA,0.0252
+HBD,0.0202
+NumAromaticRings,0.0116
+HeavyAtomCount,0.0104
+RingCount,0.0051
