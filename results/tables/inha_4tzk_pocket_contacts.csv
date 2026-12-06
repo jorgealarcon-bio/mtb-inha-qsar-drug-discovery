@@ -1,0 +1,19 @@
+pdb_id,ligand_id,res_label,resname,resnum,chemical_class,min_heavy_dist_A,min_polar_dist_A,putative_hbond
+4TZK,641,TYR158,TYR,158,Polar,2.63,2.63,True
+4TZK,641,NAD(cofactor),NAD,500,Cofactor (NAD),2.67,2.67,True
+4TZK,641,MET155,MET,155,Hydrophobic,3.25,6.38,False
+4TZK,641,MET199,MET,199,Hydrophobic,3.26,3.49,True
+4TZK,641,PRO156,PRO,156,Hydrophobic,3.43,7.47,False
+4TZK,641,MET103,MET,103,Hydrophobic,3.44,4.8,False
+4TZK,641,GLY96,GLY,96,Polar,3.48,6.67,False
+4TZK,641,ILE215,ILE,215,Hydrophobic,3.48,8.03,False
+4TZK,641,ALA157,ALA,157,Hydrophobic,3.56,7.39,False
+4TZK,641,GLY104,GLY,104,Polar,3.86,7.98,False
+4TZK,641,PHE97,PHE,97,Hydrophobic,3.87,6.76,False
+4TZK,641,LEU218,LEU,218,Hydrophobic,3.88,9.91,False
+4TZK,641,MET161,MET,161,Hydrophobic,3.92,4.72,False
+4TZK,641,LYS165,LYS,165,Charged,3.93,4.59,False
+4TZK,641,MET98,MET,98,Hydrophobic,4.18,7.76,False
+4TZK,641,PHE149,PHE,149,Hydrophobic,4.19,5.84,False
+4TZK,641,LEU207,LEU,207,Hydrophobic,4.41,10.19,False
+4TZK,641,ILE202,ILE,202,Hydrophobic,4.42,8.3,False

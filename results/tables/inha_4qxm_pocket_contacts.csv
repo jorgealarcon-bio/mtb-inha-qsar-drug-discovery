@@ -1,0 +1,18 @@
+pdb_id,ligand_id,res_label,resname,resnum,chemical_class,min_heavy_dist_A,min_polar_dist_A,putative_hbond
+4QXM,713,NAD(cofactor),NAD,301,Cofactor (NAD),2.71,2.71,True
+4QXM,713,MET98,MET,98,Hydrophobic,2.79,2.79,True
+4QXM,713,MET103,MET,103,Hydrophobic,3.01,5.08,False
+4QXM,713,LEU207,LEU,207,Hydrophobic,3.11,10.93,False
+4QXM,713,THR196,THR,196,Polar,3.18,5.29,False
+4QXM,713,ILE202,ILE,202,Hydrophobic,3.35,8.63,False
+4QXM,713,GLY96,GLY,96,Polar,3.41,4.83,False
+4QXM,713,MET199,MET,199,Hydrophobic,3.57,6.02,False
+4QXM,713,ALA201,ALA,201,Hydrophobic,3.6,8.61,False
+4QXM,713,ALA198,ALA,198,Hydrophobic,3.63,5.31,False
+4QXM,713,PHE97,PHE,97,Hydrophobic,3.66,5.68,False
+4QXM,713,MET161,MET,161,Hydrophobic,3.74,4.47,False
+4QXM,713,PHE149,PHE,149,Hydrophobic,3.87,7.23,False
+4QXM,713,TYR158,TYR,158,Polar,3.89,7.26,False
+4QXM,713,GLN100,GLN,100,Polar,3.91,5.01,False
+4QXM,713,ALA206,ALA,206,Hydrophobic,3.92,11.27,False
+4QXM,713,PRO99,PRO,99,Hydrophobic,4.26,4.74,False
