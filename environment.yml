@@ -1,0 +1,13 @@
+name: cadd-inha
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - rdkit
+  - scikit-learn
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - biopython
