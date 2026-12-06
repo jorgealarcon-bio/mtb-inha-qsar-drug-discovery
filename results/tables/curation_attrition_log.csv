@@ -1,0 +1,7 @@
+step,n_records,n_unique_molecules,notes
+1_Raw_ChEMBL_IC50,488,430,All IC50 records retrieved from API
+2_Valid_SMILES_and_nM,456,398,"Non-null SMILES, IC50 > 0, units == nM"
+3_Exact_Relation_Only,402,345,Exact '=' measurements only (52 right-censored '>' rows separated)
+4_Validity_and_No_Flagged_Dups,364,342,Removed 38 validity-commented or potential_duplicate rows
+5_RDKit_Standardized,364,341,"Salt-stripped (1 salt rows), neutralized, organic parent molecules"
+6_Deduplicated_Consistent,339,339,Aggregated by InChIKey median pIC50; dropped 2 replicate conflicts (range > 1.5)
